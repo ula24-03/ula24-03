@@ -7,7 +7,8 @@ Aspiring Python Backend Developer
 </h3>
 
 <p align="center">
-Building practical software | Learning backend engineering
+Building practical software | Learning backend engineering<br>
+<a href="https://ula24-03.github.io/">Portfolio and searchable project catalog</a>
 </p>
 
 ---
@@ -36,41 +37,14 @@ Building practical software | Learning backend engineering
 
 ## Featured Projects
 
-### EduCore CRM Pro
-
-Education management platform.
-
-- REST API with FastAPI
-- Role-based access control
-- Student and course management
-- Attendance and payment tracking
-- SQLite database
-- Automated testing
-
-[View Repository](https://github.com/ula24-03/educore-crm-pro)
-
-### DevTask Manager
-
-Developer task management application.
-
-- Flask backend
-- CRUD operations
-- SQLite database
-- Responsive dashboard
-- Automated API tests
-
-[View Repository](https://github.com/ula24-03/devtask-manager)
-
-### PC System Monitor
-
-Real-time computer resource monitoring dashboard.
-
-- CPU monitoring
-- Memory and disk usage
-- Performance visualization
-- Python and psutil
-
-[View Repository](https://github.com/ula24-03/pc-system-monitor)
+| Project | What you can do | Built with |
+| --- | --- | --- |
+| [EduCore CRM Pro](https://github.com/ula24-03/educore-crm-pro) | Manage students and courses, track attendance and payments with role-based access. | FastAPI, SQLite, automated API tests |
+| [DevTask Manager](https://github.com/ula24-03/devtask-manager) | Create and update tasks, set priorities and follow progress in a responsive dashboard. | Flask, SQLite, automated API tests |
+| [PC System Monitor](https://github.com/ula24-03/pc-system-monitor) | Inspect CPU, memory and disk usage and follow CPU history. | Python, Flask, psutil |
+| [Electronics Lab Pro](https://github.com/ula24-03/electronics-lab-pro) | Experiment with analog circuits and virtual microcontrollers. | JavaScript, browser simulation |
+| [Database Studio](https://github.com/ula24-03/database-studio) | Run SQL exercises, inspect tables and export results. | SQLite WebAssembly, JavaScript |
+| [JARVIS AI Pro](https://github.com/ula24-03/jarvis-ai-pro) | Work with a local text assistant, notes and documents. | Python, SQLite, llama.cpp |
 
 ---
 
